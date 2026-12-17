@@ -221,8 +221,8 @@ export default function Inicio({ luzEncendida, alternarLuz }) {
         {/* Texto de Bienvenida */}
         <div className="content">
           <div className="saludo">Hola, soy David Balbi</div>
-          <h1>Me gusta crear cosas <span>divertidas</span> e <span>interactivas</span> con código.</h1>
-          <p>Desarrollador Web Full Stack apasionado por las soluciones digitales.</p>
+          <h1>Desarrollo <span>software</span> y construyo <span>soluciones tecnológicas</span>.</h1>
+          <p>Desarrollador Full Stack | Técnico Superior en Programación | Estudiante de Ingeniería | Profesor de Informática.</p>
           <div className="switch-wrapper">
             <label className="switch">
               <input type="checkbox" checked={luzEncendida} onChange={alternarLuz} />

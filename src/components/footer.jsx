@@ -5,11 +5,11 @@ import "./footer.css"; // <- Corregido: Importamos tu CSS plano original
 export default function Footer() {
   return (
     <footer className="footer">
-      <p>&copy; {new Date().getFullYear()} David. Todos los derechos reservados.</p>
+      <p>&copy; {new Date().getFullYear()} David Balbi. Todos los derechos reservados.</p>
       
       <div className="social-links">
         {/* GitHub corregido */}
-        <a href="https://github.com/majestuoso" target="_blank" rel="noopener noreferrer" className="link">
+        <a href="https://github.com/David-Balbi" target="_blank" rel="noopener noreferrer" className="link">
           💻 GitHub
         </a>
         

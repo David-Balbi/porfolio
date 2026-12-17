@@ -31,12 +31,12 @@ export default function Sobre() {
                 <div className="bloque-contenido">
                   <h3>Educación Formal</h3>
                   <div className="item-trayectoria">
-                    <h4>Análisis de Sistemas</h4>
-                    <p className="lugar">ISFDT 166 | mar. 2026 – Actualidad</p>
+                    <h4>Ingeniería en Programación</h4>
+                    <p className="lugar">UNICEN | En curso</p>
                   </div>
                   <div className="item-trayectoria">
                     <h4>Técnico Superior en Análisis, Desarrollo y Programación de Aplicaciones</h4>
-                    <p className="lugar">ISFDT 166 | mar. 2023 – Actualidad</p>
+                    <p className="lugar">ISFDT 166 | 2023 – 2026 | Graduado</p>
                   </div>
                   <hr className="separador-interno" />
                   <h3>Licencias y Certificaciones</h3>
@@ -75,6 +75,9 @@ export default function Sobre() {
                     <ul>
                       <li>HTML5 & CSS3</li>
                       <li>JavaScript</li>
+                      <li>React</li>
+                      <li>TypeScript</li>
+                      <li>Material UI</li>
                       <li>Bootstrap</li>
                       <li>Consumo de API REST</li>
                     </ul>
@@ -82,12 +85,59 @@ export default function Sobre() {
                   <div className="categoria-skill">
                     <h3>Backend</h3>
                     <ul>
+                      <li>Node.js</li>
+                      <li>Express</li>
+                      <li>Java</li>
+                      <li>Spring Boot</li>
+                      <li>Python</li>
                       <li>PHP</li>
                       <li>Laravel</li>
                       <li>MySQL</li>
+                      <li>PostgreSQL</li>
+                      <li>SQLite</li>
+                      <li>Prisma ORM</li>
+                      <li>Supabase</li>
                       <li>Programación Orientada a Objetos (POO)</li>
+                      <li>APIs REST</li>
                     </ul>
                   </div>
+                  <div className="categoria-skill">
+                    <h3>DevOps y herramientas</h3>
+                    <ul>
+                      <li>Git</li>
+                      <li>GitHub</li>
+                      <li>GitHub Actions</li>
+                      <li>Docker</li>
+                      <li>Linux</li>
+                      <li>Bash</li>
+                      <li>Render</li>
+                      <li>Visual Studio Code</li>
+                      <li>IntelliJ IDEA</li>
+                    </ul>
+                  </div>
+
+                  <div className="categoria-skill">
+                    <h3>Testing y calidad de software</h3>
+                    <ul>
+                      <li>Playwright</li>
+                      <li>Testing funcional</li>
+                      <li>Automatización de pruebas</li>
+                      <li>Pruebas de integración</li>
+                      <li>Accesibilidad web</li>
+                    </ul>
+                  </div>
+
+                  <div className="categoria-skill">
+                    <h3>Inteligencia artificial</h3>
+                    <ul>
+                      <li>Integración de APIs de IA</li>
+                      <li>OpenAI</li>
+                      <li>Agentes inteligentes</li>
+                      <li>Automatización de procesos</li>
+                      <li>IA aplicada al desarrollo de software</li>
+                    </ul>
+                  </div>
+
                 </div>
               </div>
             </div>
@@ -106,7 +156,7 @@ export default function Sobre() {
               <div className="acordeon-content">
                 <div className="bloque-contenido">
                   <div className="item-trayectoria">
-                    <h4>Profesor Substituto</h4>
+                    <h4>Profesor de Informática</h4>
                     <p className="lugar">EES N13 • Contrato temporal | mar. 2026 - Actualidad</p>
                     <p className="descripcion">Docencia orientada a la educación secundaria.</p>
                   </div>

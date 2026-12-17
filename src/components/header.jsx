@@ -6,13 +6,14 @@ export default function Header() {
   return (
     <header className="header">
       <div className="logo">
-        <span>Mi Portafolio</span>
+        <span>David Balbi | Developer</span>
       </div>
       <button className="menu-btn" onClick={() => setMenuOpen(!menuOpen)}>
         ☰
       </button>
       <nav className={`nav ${menuOpen ? "open" : ""}`}>
         <a href="#inicio">Inicio</a>
+        <a href="#sobre">Sobre mí</a>
         <a href="#proyectos">Proyectos</a>
         <a href="#contacto">Contacto</a>
       </nav>
