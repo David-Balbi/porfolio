@@ -4,11 +4,37 @@ import styles from "./ProyectoCard.module.css"; // Importamos tus estilos origin
 
 const MIS_PROYECTOS = [
   {
+    id: 100,
+    titulo: "HubCourse — Plataforma educativa con IA",
+    descripcion: "Plataforma Full Stack de formación online con inteligencia artificial, cursos, evaluaciones, certificados verificables, gestión académica e integración de Mercado Pago.",
+    tecnologias: [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "PostgreSQL",
+      "Prisma",
+      "Supabase",
+      "Docker",
+      "Render",
+      "Inteligencia Artificial"
+    ],
+    link: "https://github.com/David-Balbi/hubcourse-studio",
+    deployUrl: "https://hubcourse.com.ar"
+  },
+
+  {
     id: 1,
-    titulo: "Sistema de Inventario Maniquíes",
-    descripcion: "Desarrollo de base de datos relacional y sistema de gestión de stock para fábrica de figuras humanas y animales.",
-    tecnologias: ["PHP", "MySQL", "Ubuntu"],
-    link: "https://github.com/majestuoso/Gestion_BD_Tecda3.git"
+    titulo: "PizzerIA — Sistema Full Stack con IA",
+    descripcion: "Aplicación web Full Stack para la gestión de pedidos de una pizzería, con frontend y backend independientes, persistencia de datos en MongoDB e integración de agentes inteligentes de OpenAI para automatizar procesos.",
+    tecnologias: [
+      "TypeScript",
+      "Node.js",
+      "MongoDB",
+      "OpenAI",
+      "Agentes IA",
+      "API REST"
+    ],
+    link: "https://github.com/David-Balbi/PizzerIA"
   },
   {
     id: 2,
@@ -40,7 +66,7 @@ export default function Proyectos() {
     <section id="proyectos" className="proyectos">
       <h2>Mis Proyectos</h2>
       <div className="proyectos-grid">
-        
+
         {/* 1. Tus 4 proyectos originales mediante el map */}
         {MIS_PROYECTOS.map((proyecto) => (
           <ProyectoCard key={proyecto.id} proyecto={proyecto} />
@@ -53,17 +79,17 @@ export default function Proyectos() {
             <p className={styles.description}>
               Interfaz dinámica para consultar el estado del tiempo en tiempo real consumiendo APIs climáticas.
             </p>
-            
+
             <div className={styles.techList}>
               <span className={styles.techTag}>HTML5</span>
               <span className={styles.techTag}>CSS3</span>
               <span className={styles.techTag}>JavaScript</span>
             </div>
 
-            <a 
-              href="https://majestuoso.github.io/clima/" 
-              target="_blank" 
-              rel="noopener noreferrer" 
+            <a
+              href="https://david-balbi.github.io/clima/"
+              target="_blank"
+              rel="noopener noreferrer"
               className={styles.link}
             >
               🚀 Ver proyecto en vivo →
@@ -78,17 +104,17 @@ export default function Proyectos() {
             <p className={styles.description}>
               Sitio web de comercio electrónico autoadministrable desarrollado a medida, con pasarela de pagos integrada y optimización de catálogo.
             </p>
-            
+
             <div className={styles.techList}>
               <span className={styles.techTag}>WordPress</span>
               <span className={styles.techTag}>WooCommerce</span>
               <span className={styles.techTag}>Railway</span>
             </div>
 
-            <a 
-              href="https://joyeria-rodriguez-desarrollo.up.railway.app//" 
-              target="_blank" 
-              rel="noopener noreferrer" 
+            <a
+              href="https://joyeria-rodriguez-desarrollo.up.railway.app//"
+              target="_blank"
+              rel="noopener noreferrer"
               className={styles.link}
             >
               🛍️ Ver tienda en vivo →

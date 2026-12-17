@@ -37,7 +37,7 @@ export default function ProyectoCard({ proyecto }) {
             className={styles.link}
             style={{ marginTop: '12px', color: '#10b981', borderTop: '1px solid #1e293b', paddingTop: '12px' }}
           >
-            🚀 Ver sitio en vivo (GitHub Pages) →
+            🚀 Ver aplicación en vivo →
           </a>
         )}
 
